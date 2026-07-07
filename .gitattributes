@@ -1,2 +1,4 @@
 * text eol=lf
 *.png binary
+
+spec.pdf.bz2 -text
